@@ -1,0 +1,118 @@
+<!--esto es un comentario y no se vera en la pagina-->
+<!DOCTYPE html> <!--Este es para que el navegador lo lea como pagina actual-->
+<meta charset="UTF-8"> <!--para que me deje usar acentos-->
+<html><!--Esta es la estrcutura basica de un html-->
+<head>
+    
+    <title>Mi primera web</title><!--Esta estiqueca muestra a los usuarios el titulo del elemento que esta buscado-->
+</head>
+<body>
+<h1>Mi primer heading</h1><!--Esta etiqueta se utiliza para entregar un titulo al contenido que viene despues(solo para titulo)-->
+<h2> Mi segundo heading</h2><!--Esta etiqueta se usa como subtitulos-->
+<h3>Mi tercer heading</h3><!--indican sub-subtitulos y asi susecivamente con todos los demas-->
+<h4>Mi cuarto heading</h4>
+<h5>Mi quinto heading</h5>
+<h6>raro</h6>
+<p> Odio al poli</p><!--esta etuqiete es de parrafo y podras poner el texto que quieras-->
+<p>Enserio odio al Poli</p>
+<hr> <!--genera una división dentro del contenido de la pagina-->
+<H2>Jok</H2><!--Para que veas que puedes poner los titulos donde sea dentro de tu body-->
+<p>Más texto(no se me ocurre nada)</p>
+<p>Este texto es<span style="color: blue;"> más largo</span > y <br>es para demostrar
+la etiqueta span!<br><!--la etiqueta span sirve para referenciar texto que luego 
+texto que  seva encotnrar denytro de otras etiquetas como en este caso la p-->
+<!--no te preoucupes por style por ahora es css,br es un salto de linea dentro de tu texto-->
+<br>
+<a target="_blank" href="https://www.google.com">Ir a google</a>
+<!--a es para poner hipervinculos, href es para colocar la direción ip del destino y target es para que lo habra en otra pesaña-->
+</p>
+<img src="img/arch-linux-pixel-art-wallpaper-v0-4onvd4cxgj6b1.webp" width="800" height="400"/>
+<!--img src es para meter imagenes en este caso fue una local pero tamvien podemos poner un vínculo de alguna imagen en linea,
+whidth es para modificar el ancho y heigth es para la altura de la imagen-->
+<br><br>
+<form action="/formulario" method="get"><!--dentro de form tendremos que colocar distintas etiquetas para recopilar información del usuario-->
+    <!--action nos permite enviar las respuestas al servidor-->
+    <!-- method es el metodo e el que envia los valorese, en este caso get envia los valores que se encuentran dentro de los campos a la url
+     en caso de usar post en caso de tener varios campos que contestar-->
+    <label for="Nombre">Nombre</label><!--nos ayuda a indicar el dato que queremos del usuario
+    en el for colocamos el indetificador del campo al cual nosotros queremos dar foco-->
+    <input type="text" id="Nombre" name="la llave del servidor donde se gurda lo que ingrese el usuario" placeholder="Nombre"/> 
+    <!-- input genera  un campo de texto donde el usuario ingresara información,se le coloca el mismo 
+    identificador al campo al cual queremos que haga referencia el label-->
+    <!--el tema del identificador sirve para que cuando alguien haga click sobre el texto del label se sleccione el input
+    automaticamente y el paceholder sirve para idicar al usuario que tiene que colocar-->
+    <!--Con type puedes identificar si quieres texto o un boton aunque si no lo colocas 
+    estara por default como text(comandos:pasword,text, fiile,radio,checkbox etc.)-->
+<br>
+<br>
+<label for="Apellido">Apellido </label>
+<input type="text" id="Apellido" name="Apellido" placeholder="Apellido"> 
+<br> <br>
+<label for="comentario">comentario</label>
+<br>
+<textarea cols="50" rows="10" id="comentario" placeholder="ingrese comentario" name="comentario"></textarea> 
+<!-- el texarea crea un campo de entrada de texto de varias línea-->
+ <!--rouws define la altura visible de un elemento especificando cuántas líneas de texto se muestran
+  simultáneamente antes de necesitar desplazamiento y de misma manera cols es de columna -->
+  <br>
+  <input type="submit" /> <!--nos permite enviar los datos recopilados--->
+<hr> <br>
+<h2>Botones</h2>
+<br> <br>
+<button type="button"><img src="img/arch-linux-pixel-art-wallpaper-v0-4onvd4cxgj6b1.webp" />boton</button> 
+<!--en este caso devemos espesificar el comportamiento en java script, podemos hacer botones con imagenes--> 
+<br> <br>
+<button type="reset">reset</button> <!--este boton resetea todos los valores por defecto-->
+<br> <br>
+<button type="submit">submit</button> <!--cuando creamos un boton dentro de una etiqueta de forms toma el valor por defecto de submit
+es el boton de entrega-->
+<br>
+<hr>
+<br><br>
+<h2>Listas</h2>
+<br> <br>
+<ul><!--ul es lista no ordenada-->
+     <li>Elemento 1</li><!--este es un item de la lista-->
+     <li>Elemento 2</li>
+     <li>Elemento 3</li>
+     <li>Elemento 4</li>
+ </ul> 
+ <ol><!--ol es lista ordenada-->
+    <li value="50">Elemento 1</li> <!--esto nos permite empezar con el valor indicado-->
+    <li>Elemento 2</li>
+    <li>Elemento 3</li>
+    <li>Elemento 4</li>   
+ </ol>
+ <h3>Listas anidadas</h3>
+ <ol>
+    <li value="50">Elemento 1</li> 
+    <li>Elemento 2</li>
+    <li>Elemento 3</li>
+    <li>Elemento 4</li>   
+    <li>
+        <ol>
+            <li style="list-style-type:lower-alpha;">sub elemento 1</li>
+            <!--cambia la umeración de la lista a letras-->
+            <li style="list-style-type:lower-alpha;">sub elemento 2</li>
+            <li style="list-style-type:lower-alpha;">sub elemento 3</li>
+            <li style="list-style-type:lower-alpha;">sub elemento 4</li>
+        </ol>
+    </li>
+</ol>
+<br>
+<hr>
+<br><br>
+<h2>Tablas</h2>
+<table> <!--tabla ;)-->
+<tr><!--una fila dentro de la tabla-->
+<th>Precio</th><!--esto es una cabecera-->
+<th>Producto</th>
+</tr>
+<tr>
+    <td>refresco</td><!--podremos defirnir elementos estandares que se encunetran dentro de la tabla-->
+    <td>gratis</td>
+</tr>
+</table>
+</form>
+</body> 
+</html>
